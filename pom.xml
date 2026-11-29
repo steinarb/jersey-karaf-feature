@@ -39,7 +39,7 @@
         <activation-api.version>2.1.4</activation-api.version>
         <jakarta.validation-api>3.1.1</jakarta.validation-api>
         <javassist.version>3.25.0-GA</javassist.version>
-        <karaf.version>4.4.12</karaf.version>
+        <karaf.version>4.5.1</karaf.version>
     </properties>
 
     <build>
