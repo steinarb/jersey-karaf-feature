@@ -8,6 +8,7 @@
         <bundle start-level="80">mvn:com.fasterxml.jackson.core/jackson-databind/${jackson.version.databind}</bundle>
         <bundle start-level="80">mvn:com.fasterxml.jackson.core/jackson-annotations/${jackson.version.annotations}</bundle>
         <bundle start-level="80">mvn:com.fasterxml.jackson.module/jackson-module-jaxb-annotations/${jackson.version.module}</bundle>
+        <bundle start-level="80">mvn:com.fasterxml.jackson.module/jackson-module-jakarta-xmlbind-annotations/${jackson.version}</bundle>
         <bundle start-level="80">mvn:org.glassfish.jersey.containers/jersey-container-servlet/${jersey.version}</bundle>
         <bundle start-level="80">mvn:org.glassfish.jersey.core/jersey-server/${jersey.version}</bundle>
         <bundle start-level="80">mvn:org.glassfish.jersey.core/jersey-client/${jersey.version}</bundle>
